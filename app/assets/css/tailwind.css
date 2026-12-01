@@ -1,0 +1,34 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Urbanist", ui-sans-serif, system-ui, sans-serif;
+
+  --color-brand: #fd853a;
+  --color-brand-dark: #e56e24;
+  --color-brand-soft: #fff1e6;
+  --color-ink: #171717;
+  --color-ink-soft: #222222;
+  --color-ink-card: #1c1c1c;
+  --color-muted: #8a8a8a;
+  --color-line: #2c2c2c;
+  --color-canvas: #f6f6f6;
+  --color-surface: #ffffff;
+
+  --shadow-card: 0 18px 50px rgba(16, 16, 16, 0.08);
+  --shadow-nav: 0 10px 30px rgba(0, 0, 0, 0.18);
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-surface font-sans text-ink antialiased;
+  }
+
+  button,
+  a {
+    @apply transition-colors duration-200;
+  }
+}

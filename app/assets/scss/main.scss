@@ -1,0 +1,68 @@
+@use "variables" as *;
+@use "animations";
+
+::selection {
+  background: $brand;
+  color: $surface;
+}
+
+.site-container {
+  width: min(100% - 2rem, $container);
+  margin-inline: auto;
+}
+
+.section-space {
+  padding-block: clamp(3.5rem, 8vw, 6rem);
+}
+
+.hero-arch {
+  background: $brand;
+  box-shadow: 0 24px 60px rgba($brand, 0.28);
+}
+
+.hero-cta {
+  pointer-events: auto;
+}
+
+.services-glow {
+  background:
+    radial-gradient(circle at 12% 18%, rgba($brand, 0.3), transparent 30%),
+    radial-gradient(circle at 88% 78%, rgba($brand, 0.16), transparent 34%),
+    linear-gradient(180deg, #121212 0%, #1a1a1a 100%);
+}
+
+.testimonials-texture {
+  background-color: $ink;
+  background-image: repeating-linear-gradient(
+    -45deg,
+    rgba(255, 255, 255, 0.035) 0,
+    rgba(255, 255, 255, 0.035) 1px,
+    transparent 1px,
+    transparent 14px
+  );
+}
+
+.timeline-line {
+  background-image: repeating-linear-gradient(
+    to bottom,
+    $brand 0,
+    $brand 6px,
+    transparent 6px,
+    transparent 14px
+  );
+}
+
+.glass-panel {
+  background: rgba(18, 18, 18, 0.55);
+  backdrop-filter: blur(16px);
+}
+
+[data-animate] {
+  will-change: transform, opacity;
+}
+
+@media (max-width: 640px) {
+  .site-container {
+    width: min(100% - 1.25rem, $container);
+  }
+}
